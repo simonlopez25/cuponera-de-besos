@@ -15,7 +15,7 @@ const CUPONES = [
   { id: "clavicula", categoria: "intimos", icono: "gem", titulo: "Beso en la clavícula", detalle: "Despacio, aprovechando un escote o camiseta abierta." },
   { id: "pared", categoria: "intimos", icono: "brick-wall", titulo: "Beso contra la pared", detalle: "Sin moverse del sitio hasta que el otro ceda." },
   { id: "respiracion", categoria: "intimos", icono: "wind", titulo: "Beso de respiración", detalle: "Labios muy cerca, alternando besos cortos y aliento." },
-  { id: "comodin", categoria: "comodin", icono: "dices", titulo: "Comodín picante", detalle: "Canjeable por el beso o zona que elija quien lo redime." },
+  { id: "comodin", categoria: "comodin", icono: "dices", titulo: "Comodín", detalle: "Canjeable por el beso o zona que elija quien lo redime." },
 ];
 
 const CATEGORIAS = [
